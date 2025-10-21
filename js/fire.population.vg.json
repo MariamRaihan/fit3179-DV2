@@ -1,0 +1,74 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Fire Deaths and Population Trends in Malaysia (2000 - 2021)",
+  "width": 700,
+  "height": 400,
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/MariamRaihan/fit3179-DV2/refs/heads/main/data/m-20210325041031_202307061229540_2000-2021-number-of-casualties-in-fire-breakouts-by-state-malay.csv"
+      },
+      "transform": [
+        {"filter": "datum.Condition == 'Deaths'"},
+        {
+          "aggregate": [
+            {"op": "sum", "field": "Value", "as": "TotalDeaths"}
+          ],
+          "groupby": ["Year"]
+        }
+      ],
+      "mark": {"type": "line", "color": "#d62728", "strokeWidth": 2},
+      "encoding": {
+        "x": {"field": "Year", "type": "temporal", "axis": {"title": "Year"}},
+        "y": {
+          "field": "TotalDeaths",
+          "type": "quantitative",
+          "title": "Fire Deaths",
+          "axis": {"titleColor": "#d62728"}
+        },
+        "tooltip": [
+          {"field": "Year"},
+          {"field": "TotalDeaths", "title": "Fire Deaths"}
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/MariamRaihan/fit3179-DV2/refs/heads/main/data/population_state.csv"
+      },
+      "transform": [
+        {"filter": "datum.sex == 'both' && datum.age == 'overall' && datum.ethnicity == 'overall'"},
+        {"calculate": "toDate(datum.date)", "as": "Date"},
+        {"calculate": "year(datum.Date)", "as": "Year"},
+        {"filter": "datum.Year >= 2000 && datum.Year <= 2021"},
+        {
+          "aggregate": [
+            {"op": "sum", "field": "population", "as": "TotalPopulation"}
+          ],
+          "groupby": ["Year"]
+        },
+        {"calculate": "datum.TotalPopulation / 1000000", "as": "Population_Millions"},
+        {"calculate": "toDate(datum.Year + '-01-01')", "as": "YearDate"}
+      ],
+      "mark": {"type": "line", "color": "#1f77b4", "strokeDash": [4, 2]},
+      "encoding": {
+        "x": {"field": "YearDate", "type": "temporal"},
+        "y": {
+          "field": "Population_Millions",
+          "type": "quantitative",
+          "title": "Population (millions)",
+          "axis": {"titleColor": "#1f77b4"}
+        },
+        "tooltip": [
+          {"field": "Year"},
+          {"field": "Population_Millions", "title": "Population (millions)"}
+        ]
+      }
+    }
+  ],
+  "resolve": {"scale": {"y": "independent"}}
+}
+
+
+
+

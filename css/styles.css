@@ -1,0 +1,130 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: #FFF5F0;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.chart-container {
+  width: 90%;
+  margin: 60px auto;
+  background-color: #fff;
+  border-radius: 0;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 40px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.chart-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.chart-header {
+  background-color: #fff4ef;
+  border-radius: 10px;
+  padding: 10px 25px;
+  text-align: center;
+  margin-bottom: 40px; 
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.chart-title {
+  text-align: center;
+  font-size: 1.6em;
+  font-weight: 600;
+  color: #333;
+  margin: 10px 0 30px 0;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.1em;
+  color: #555;
+  margin: -10px 0 30px 0; 
+  line-height: 1.5;
+}
+
+.map-summary {
+  background-color: #fff4ef; 
+  border-radius: 10px;
+  padding: 15px 25px;
+  margin: 30px auto;
+  max-width: 600px;
+  text-align: center;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.map-summary p {
+  margin: 5px 0;
+}
+
+.side-by-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px; 
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.side-by-side #bar_chart {
+  flex: 0 1 450px; 
+  max-width: 450px; 
+}
+
+.side-by-side #area_chart {
+  flex: 1 1 500px; 
+  min-width: 400px;
+  max-width: 600px; 
+}
+
+.side-by-side .map-summary {
+  flex: 0 1 350px; 
+  margin: 0;
+}
+
+.chart-footer {
+  background-color: #fff4ef;
+  border-radius: 10px;
+  padding: 15px 30px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  max-width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chart-footer p {
+  margin: 6px 0;
+}
+
+@media (max-width: 900px) {
+  .chart-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #symbol_map, #bar_chart, #line_chart, #area_chart, #heat_map {
+    width: 100%;
+    min-height: 400px;
+  }
+}
+
+

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Fire Casualties by State in Malaysia (2021)",
+  "width": 700,
+  "height": 400,
+  "projection": {"type": "mercator"},
+  "layer": [
+    {
+    
+      "data": {
+        "values": [{}]
+      },
+      "mark": {"type": "rect", "fill": "#cde7f0"}
+    },
+    {
+   
+      "data": {
+        "url": "https://raw.githubusercontent.com/jnewbery/CartogramMalaysia/refs/heads/master/public/data/malaysia-states.topojson",
+        "format": {"type": "topojson", "feature": "states"}
+      },
+      "transform": [
+        {
+          "lookup": "properties.Name",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/MariamRaihan/fit3179-DV2/refs/heads/main/data/m-20210325041031_202307061229540_2000-2021-number-of-casualties-in-fire-breakouts-by-state-malay.csv"
+            },
+            "key": "State",
+            "fields": ["Value", "Year", "Condition"]
+          }
+        },
+        {"filter": "datum.Year == 2021 && datum.Condition == 'Deaths'"}
+      ],
+      "mark": {"type": "geoshape", "stroke": "white"},
+      "encoding": {
+        "color": {
+          "field": "Value",
+          "type": "quantitative",
+          "title": "Deaths",
+          "scale": {"scheme": "reds"}
+        },
+        "tooltip": [
+          {"field": "properties.Name", "type": "nominal", "title": "State"},
+          {"field": "Year", "type": "nominal"},
+          {"field": "Condition", "type": "nominal"},
+          {"field": "Value", "type": "quantitative"}
+        ]
+      }
+    }
+  ]
+}
+
+
+

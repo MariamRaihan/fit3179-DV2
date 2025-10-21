@@ -1,0 +1,40 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Total Fire Casualties in Malaysia by State (2000 - 2021)",
+  "data": {
+    "url": "https://raw.githubusercontent.com/MariamRaihan/fit3179-DV2/refs/heads/main/data/m-20210325041031_202307061229540_2000-2021-number-of-casualties-in-fire-breakouts-by-state-malay.csv"
+  },
+  "transform": [
+    {
+      "aggregate": [{"op": "sum", "field": "Value", "as": "TotalCasualties"}],
+      "groupby": ["State"]
+    },
+    {"window": [{"op": "rank", "as": "Rank"}], "sort": [{"field": "TotalCasualties", "order": "descending"}]}
+  ],
+  "mark": "bar",
+  "encoding": {
+    "y": {
+      "field": "State",
+      "type": "nominal",
+      "sort": "-x",
+      "title": "State"
+    },
+    "x": {
+      "field": "TotalCasualties",
+      "type": "quantitative",
+      "title": "Total Casualties (2000 - 2021)"
+    },
+    "color": {
+      "field": "TotalCasualties",
+      "type": "quantitative",
+      "title": "Casualties",
+      "scale": {"scheme": "reds"},
+      "legend": null
+    },
+    "tooltip": [
+      {"field": "State"},
+      {"field": "TotalCasualties"}
+    ]
+  }
+}
+

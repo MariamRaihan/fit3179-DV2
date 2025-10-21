@@ -1,0 +1,17 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Fire Casualties Over Time (Injuries vs Deaths)",
+  "data": {
+    "url": "https://raw.githubusercontent.com/MariamRaihan/fit3179-DV2/refs/heads/main/data/m-20210325041031_202307061229540_2000-2021-number-of-casualties-in-fire-breakouts-by-state-malay.csv"
+  },
+  "transform": [
+    {"aggregate": [{"op": "sum", "field": "Value", "as": "Total"}], "groupby": ["Year", "Condition"]}
+  ],
+  "mark": {"type": "area", "line": {"color": "white"}, "opacity": 0.8},
+  "encoding": {
+    "x": {"field": "Year", "type": "ordinal"},
+    "y": {"field": "Total", "type": "quantitative", "title": "Total Casualties"},
+    "color": {"field": "Condition", "type": "nominal", "title": "Type"},
+    "tooltip": [{"field": "Year"}, {"field": "Condition"}, {"field": "Total"}]
+  }
+}

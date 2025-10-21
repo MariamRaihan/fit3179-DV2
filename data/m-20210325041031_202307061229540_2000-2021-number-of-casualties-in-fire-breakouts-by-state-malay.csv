@@ -1,0 +1,705 @@
+Year,State,Condition,Value
+2000,Johor,Injuries,6
+2000,Johor,Deaths,12
+2000,Kedah,Injuries,0
+2000,Kedah,Deaths,3
+2000,Kelantan,Injuries,0
+2000,Kelantan,Deaths,7
+2000,Melaka,Injuries,0
+2000,Melaka,Deaths,2
+2000,Negeri Sembilan,Injuries,3
+2000,Negeri Sembilan,Deaths,0
+2000,Pahang,Injuries,2
+2000,Pahang,Deaths,5
+2000,Perak,Injuries,7
+2000,Perak,Deaths,12
+2000,Perlis,Injuries,0
+2000,Perlis,Deaths,2
+2000,Pulau Pinang,Injuries,4
+2000,Pulau Pinang,Deaths,0
+2000,Sabah,Injuries,0
+2000,Sabah,Deaths,2
+2000,Sarawak,Injuries,5
+2000,Sarawak,Deaths,4
+2000,Selangor,Injuries,10
+2000,Selangor,Deaths,7
+2000,Terengganu,Injuries,4
+2000,Terengganu,Deaths,3
+2000,W.P. Kuala Lumpur,Injuries,1
+2000,W.P. Kuala Lumpur,Deaths,2
+2000,W.P. Labuan,Injuries,0
+2000,W.P. Labuan,Deaths,0
+2000,W.P. Putrajaya,Injuries,0
+2000,W.P. Putrajaya,Deaths,0
+2001,Johor,Injuries,34
+2001,Johor,Deaths,19
+2001,Kedah,Injuries,0
+2001,Kedah,Deaths,4
+2001,Kelantan,Injuries,0
+2001,Kelantan,Deaths,0
+2001,Melaka,Injuries,0
+2001,Melaka,Deaths,0
+2001,Negeri Sembilan,Injuries,0
+2001,Negeri Sembilan,Deaths,2
+2001,Pahang,Injuries,8
+2001,Pahang,Deaths,5
+2001,Perak,Injuries,10
+2001,Perak,Deaths,2
+2001,Perlis,Injuries,0
+2001,Perlis,Deaths,0
+2001,Pulau Pinang,Injuries,11
+2001,Pulau Pinang,Deaths,1
+2001,Sabah,Injuries,3
+2001,Sabah,Deaths,7
+2001,Sarawak,Injuries,1
+2001,Sarawak,Deaths,3
+2001,Selangor,Injuries,4
+2001,Selangor,Deaths,12
+2001,Terengganu,Injuries,1
+2001,Terengganu,Deaths,1
+2001,W.P. Kuala Lumpur,Injuries,9
+2001,W.P. Kuala Lumpur,Deaths,6
+2001,W.P. Labuan,Injuries,0
+2001,W.P. Labuan,Deaths,0
+2001,W.P. Putrajaya,Injuries,0
+2001,W.P. Putrajaya,Deaths,0
+2002,Johor,Injuries,11
+2002,Johor,Deaths,4
+2002,Kedah,Injuries,4
+2002,Kedah,Deaths,3
+2002,Kelantan,Injuries,0
+2002,Kelantan,Deaths,4
+2002,Melaka,Injuries,5
+2002,Melaka,Deaths,2
+2002,Negeri Sembilan,Injuries,0
+2002,Negeri Sembilan,Deaths,1
+2002,Pahang,Injuries,2
+2002,Pahang,Deaths,2
+2002,Perak,Injuries,14
+2002,Perak,Deaths,11
+2002,Perlis,Injuries,0
+2002,Perlis,Deaths,0
+2002,Pulau Pinang,Injuries,5
+2002,Pulau Pinang,Deaths,2
+2002,Sabah,Injuries,1
+2002,Sabah,Deaths,2
+2002,Sarawak,Injuries,13
+2002,Sarawak,Deaths,1
+2002,Selangor,Injuries,3
+2002,Selangor,Deaths,10
+2002,Terengganu,Injuries,7
+2002,Terengganu,Deaths,1
+2002,W.P. Kuala Lumpur,Injuries,11
+2002,W.P. Kuala Lumpur,Deaths,3
+2002,W.P. Labuan,Injuries,0
+2002,W.P. Labuan,Deaths,0
+2002,W.P. Putrajaya,Injuries,0
+2002,W.P. Putrajaya,Deaths,0
+2003,Johor,Injuries,10
+2003,Johor,Deaths,7
+2003,Kedah,Injuries,5
+2003,Kedah,Deaths,7
+2003,Kelantan,Injuries,0
+2003,Kelantan,Deaths,7
+2003,Melaka,Injuries,0
+2003,Melaka,Deaths,0
+2003,Negeri Sembilan,Injuries,8
+2003,Negeri Sembilan,Deaths,14
+2003,Pahang,Injuries,3
+2003,Pahang,Deaths,1
+2003,Perak,Injuries,10
+2003,Perak,Deaths,6
+2003,Perlis,Injuries,0
+2003,Perlis,Deaths,0
+2003,Pulau Pinang,Injuries,12
+2003,Pulau Pinang,Deaths,6
+2003,Sabah,Injuries,0
+2003,Sabah,Deaths,12
+2003,Sarawak,Injuries,10
+2003,Sarawak,Deaths,26
+2003,Selangor,Injuries,5
+2003,Selangor,Deaths,6
+2003,Terengganu,Injuries,0
+2003,Terengganu,Deaths,1
+2003,W.P. Kuala Lumpur,Injuries,5
+2003,W.P. Kuala Lumpur,Deaths,7
+2003,W.P. Labuan,Injuries,0
+2003,W.P. Labuan,Deaths,0
+2003,W.P. Putrajaya,Injuries,0
+2003,W.P. Putrajaya,Deaths,0
+2004,Johor,Injuries,24
+2004,Johor,Deaths,17
+2004,Kedah,Injuries,1
+2004,Kedah,Deaths,2
+2004,Kelantan,Injuries,8
+2004,Kelantan,Deaths,5
+2004,Melaka,Injuries,4
+2004,Melaka,Deaths,0
+2004,Negeri Sembilan,Injuries,0
+2004,Negeri Sembilan,Deaths,4
+2004,Pahang,Injuries,3
+2004,Pahang,Deaths,1
+2004,Perak,Injuries,28
+2004,Perak,Deaths,6
+2004,Perlis,Injuries,0
+2004,Perlis,Deaths,0
+2004,Pulau Pinang,Injuries,3
+2004,Pulau Pinang,Deaths,2
+2004,Sabah,Injuries,5
+2004,Sabah,Deaths,15
+2004,Sarawak,Injuries,18
+2004,Sarawak,Deaths,2
+2004,Selangor,Injuries,7
+2004,Selangor,Deaths,5
+2004,Terengganu,Injuries,0
+2004,Terengganu,Deaths,1
+2004,W.P. Kuala Lumpur,Injuries,6
+2004,W.P. Kuala Lumpur,Deaths,5
+2004,W.P. Labuan,Injuries,0
+2004,W.P. Labuan,Deaths,0
+2004,W.P. Putrajaya,Injuries,0
+2004,W.P. Putrajaya,Deaths,0
+2005,Johor,Injuries,5
+2005,Johor,Deaths,10
+2005,Kedah,Injuries,0
+2005,Kedah,Deaths,1
+2005,Kelantan,Injuries,18
+2005,Kelantan,Deaths,0
+2005,Melaka,Injuries,6
+2005,Melaka,Deaths,3
+2005,Negeri Sembilan,Injuries,9
+2005,Negeri Sembilan,Deaths,2
+2005,Pahang,Injuries,4
+2005,Pahang,Deaths,5
+2005,Perak,Injuries,11
+2005,Perak,Deaths,6
+2005,Perlis,Injuries,2
+2005,Perlis,Deaths,1
+2005,Pulau Pinang,Injuries,4
+2005,Pulau Pinang,Deaths,3
+2005,Sabah,Injuries,2
+2005,Sabah,Deaths,18
+2005,Sarawak,Injuries,12
+2005,Sarawak,Deaths,8
+2005,Selangor,Injuries,31
+2005,Selangor,Deaths,8
+2005,Terengganu,Injuries,1
+2005,Terengganu,Deaths,0
+2005,W.P. Kuala Lumpur,Injuries,8
+2005,W.P. Kuala Lumpur,Deaths,3
+2005,W.P. Labuan,Injuries,1
+2005,W.P. Labuan,Deaths,2
+2005,W.P. Putrajaya,Injuries,1
+2005,W.P. Putrajaya,Deaths,0
+2006,Johor,Injuries,2
+2006,Johor,Deaths,7
+2006,Kedah,Injuries,1
+2006,Kedah,Deaths,2
+2006,Kelantan,Injuries,5
+2006,Kelantan,Deaths,11
+2006,Melaka,Injuries,1
+2006,Melaka,Deaths,6
+2006,Negeri Sembilan,Injuries,6
+2006,Negeri Sembilan,Deaths,0
+2006,Pahang,Injuries,4
+2006,Pahang,Deaths,5
+2006,Perak,Injuries,10
+2006,Perak,Deaths,4
+2006,Perlis,Injuries,0
+2006,Perlis,Deaths,0
+2006,Pulau Pinang,Injuries,14
+2006,Pulau Pinang,Deaths,5
+2006,Sabah,Injuries,18
+2006,Sabah,Deaths,11
+2006,Sarawak,Injuries,5
+2006,Sarawak,Deaths,10
+2006,Selangor,Injuries,8
+2006,Selangor,Deaths,7
+2006,Terengganu,Injuries,5
+2006,Terengganu,Deaths,0
+2006,W.P. Kuala Lumpur,Injuries,7
+2006,W.P. Kuala Lumpur,Deaths,3
+2006,W.P. Labuan,Injuries,0
+2006,W.P. Labuan,Deaths,0
+2006,W.P. Putrajaya,Injuries,0
+2006,W.P. Putrajaya,Deaths,0
+2007,Johor,Injuries,6
+2007,Johor,Deaths,7
+2007,Kedah,Injuries,1
+2007,Kedah,Deaths,2
+2007,Kelantan,Injuries,8
+2007,Kelantan,Deaths,6
+2007,Melaka,Injuries,0
+2007,Melaka,Deaths,1
+2007,Negeri Sembilan,Injuries,6
+2007,Negeri Sembilan,Deaths,7
+2007,Pahang,Injuries,10
+2007,Pahang,Deaths,8
+2007,Perak,Injuries,7
+2007,Perak,Deaths,15
+2007,Perlis,Injuries,0
+2007,Perlis,Deaths,1
+2007,Pulau Pinang,Injuries,1
+2007,Pulau Pinang,Deaths,5
+2007,Sabah,Injuries,6
+2007,Sabah,Deaths,9
+2007,Sarawak,Injuries,6
+2007,Sarawak,Deaths,9
+2007,Selangor,Injuries,6
+2007,Selangor,Deaths,7
+2007,Terengganu,Injuries,0
+2007,Terengganu,Deaths,0
+2007,W.P. Kuala Lumpur,Injuries,8
+2007,W.P. Kuala Lumpur,Deaths,3
+2007,W.P. Labuan,Injuries,1
+2007,W.P. Labuan,Deaths,0
+2007,W.P. Putrajaya,Injuries,1
+2007,W.P. Putrajaya,Deaths,0
+2008,Johor,Injuries,2
+2008,Johor,Deaths,5
+2008,Kedah,Injuries,8
+2008,Kedah,Deaths,3
+2008,Kelantan,Injuries,7
+2008,Kelantan,Deaths,4
+2008,Melaka,Injuries,4
+2008,Melaka,Deaths,2
+2008,Negeri Sembilan,Injuries,4
+2008,Negeri Sembilan,Deaths,2
+2008,Pahang,Injuries,2
+2008,Pahang,Deaths,3
+2008,Perak,Injuries,25
+2008,Perak,Deaths,10
+2008,Perlis,Injuries,0
+2008,Perlis,Deaths,0
+2008,Pulau Pinang,Injuries,3
+2008,Pulau Pinang,Deaths,4
+2008,Sabah,Injuries,6
+2008,Sabah,Deaths,16
+2008,Sarawak,Injuries,8
+2008,Sarawak,Deaths,10
+2008,Selangor,Injuries,8
+2008,Selangor,Deaths,20
+2008,Terengganu,Injuries,0
+2008,Terengganu,Deaths,1
+2008,W.P. Kuala Lumpur,Injuries,2
+2008,W.P. Kuala Lumpur,Deaths,8
+2008,W.P. Labuan,Injuries,0
+2008,W.P. Labuan,Deaths,0
+2008,W.P. Putrajaya,Injuries,0
+2008,W.P. Putrajaya,Deaths,0
+2009,Johor,Injuries,3
+2009,Johor,Deaths,1
+2009,Kedah,Injuries,7
+2009,Kedah,Deaths,7
+2009,Kelantan,Injuries,2
+2009,Kelantan,Deaths,7
+2009,Melaka,Injuries,0
+2009,Melaka,Deaths,3
+2009,Negeri Sembilan,Injuries,4
+2009,Negeri Sembilan,Deaths,2
+2009,Pahang,Injuries,4
+2009,Pahang,Deaths,2
+2009,Perak,Injuries,27
+2009,Perak,Deaths,6
+2009,Perlis,Injuries,0
+2009,Perlis,Deaths,0
+2009,Pulau Pinang,Injuries,1
+2009,Pulau Pinang,Deaths,3
+2009,Sabah,Injuries,5
+2009,Sabah,Deaths,13
+2009,Sarawak,Injuries,3
+2009,Sarawak,Deaths,7
+2009,Selangor,Injuries,9
+2009,Selangor,Deaths,14
+2009,Terengganu,Injuries,2
+2009,Terengganu,Deaths,0
+2009,W.P. Kuala Lumpur,Injuries,4
+2009,W.P. Kuala Lumpur,Deaths,11
+2009,W.P. Labuan,Injuries,0
+2009,W.P. Labuan,Deaths,0
+2009,W.P. Putrajaya,Injuries,0
+2009,W.P. Putrajaya,Deaths,0
+2010,Johor,Injuries,1
+2010,Johor,Deaths,12
+2010,Kedah,Injuries,8
+2010,Kedah,Deaths,4
+2010,Kelantan,Injuries,1
+2010,Kelantan,Deaths,3
+2010,Melaka,Injuries,2
+2010,Melaka,Deaths,2
+2010,Negeri Sembilan,Injuries,6
+2010,Negeri Sembilan,Deaths,5
+2010,Pahang,Injuries,1
+2010,Pahang,Deaths,10
+2010,Perak,Injuries,13
+2010,Perak,Deaths,4
+2010,Perlis,Injuries,3
+2010,Perlis,Deaths,0
+2010,Pulau Pinang,Injuries,16
+2010,Pulau Pinang,Deaths,7
+2010,Sabah,Injuries,2
+2010,Sabah,Deaths,14
+2010,Sarawak,Injuries,1
+2010,Sarawak,Deaths,6
+2010,Selangor,Injuries,21
+2010,Selangor,Deaths,17
+2010,Terengganu,Injuries,2
+2010,Terengganu,Deaths,3
+2010,W.P. Kuala Lumpur,Injuries,5
+2010,W.P. Kuala Lumpur,Deaths,1
+2010,W.P. Labuan,Injuries,0
+2010,W.P. Labuan,Deaths,1
+2010,W.P. Putrajaya,Injuries,0
+2010,W.P. Putrajaya,Deaths,0
+2011,Johor,Injuries,6
+2011,Johor,Deaths,7
+2011,Kedah,Injuries,0
+2011,Kedah,Deaths,1
+2011,Kelantan,Injuries,8
+2011,Kelantan,Deaths,5
+2011,Melaka,Injuries,6
+2011,Melaka,Deaths,0
+2011,Negeri Sembilan,Injuries,3
+2011,Negeri Sembilan,Deaths,6
+2011,Pahang,Injuries,4
+2011,Pahang,Deaths,1
+2011,Perak,Injuries,19
+2011,Perak,Deaths,9
+2011,Perlis,Injuries,0
+2011,Perlis,Deaths,2
+2011,Pulau Pinang,Injuries,5
+2011,Pulau Pinang,Deaths,4
+2011,Sabah,Injuries,11
+2011,Sabah,Deaths,14
+2011,Sarawak,Injuries,6
+2011,Sarawak,Deaths,11
+2011,Selangor,Injuries,6
+2011,Selangor,Deaths,11
+2011,Terengganu,Injuries,5
+2011,Terengganu,Deaths,2
+2011,W.P. Kuala Lumpur,Injuries,2
+2011,W.P. Kuala Lumpur,Deaths,7
+2011,W.P. Labuan,Injuries,0
+2011,W.P. Labuan,Deaths,0
+2011,W.P. Putrajaya,Injuries,0
+2011,W.P. Putrajaya,Deaths,0
+2012,Johor,Injuries,8
+2012,Johor,Deaths,10
+2012,Kedah,Injuries,5
+2012,Kedah,Deaths,12
+2012,Kelantan,Injuries,0
+2012,Kelantan,Deaths,16
+2012,Melaka,Injuries,1
+2012,Melaka,Deaths,2
+2012,Negeri Sembilan,Injuries,5
+2012,Negeri Sembilan,Deaths,1
+2012,Pahang,Injuries,8
+2012,Pahang,Deaths,14
+2012,Perak,Injuries,11
+2012,Perak,Deaths,29
+2012,Perlis,Injuries,0
+2012,Perlis,Deaths,2
+2012,Pulau Pinang,Injuries,0
+2012,Pulau Pinang,Deaths,16
+2012,Sabah,Injuries,20
+2012,Sabah,Deaths,8
+2012,Sarawak,Injuries,13
+2012,Sarawak,Deaths,14
+2012,Selangor,Injuries,17
+2012,Selangor,Deaths,2
+2012,Terengganu,Injuries,1
+2012,Terengganu,Deaths,9
+2012,W.P. Kuala Lumpur,Injuries,4
+2012,W.P. Kuala Lumpur,Deaths,15
+2012,W.P. Labuan,Injuries,5
+2012,W.P. Labuan,Deaths,2
+2012,W.P. Putrajaya,Injuries,0
+2012,W.P. Putrajaya,Deaths,0
+2013,Johor,Injuries,4
+2013,Johor,Deaths,12
+2013,Kedah,Injuries,13
+2013,Kedah,Deaths,1
+2013,Kelantan,Injuries,7
+2013,Kelantan,Deaths,0
+2013,Melaka,Injuries,2
+2013,Melaka,Deaths,1
+2013,Negeri Sembilan,Injuries,13
+2013,Negeri Sembilan,Deaths,2
+2013,Pahang,Injuries,0
+2013,Pahang,Deaths,0
+2013,Perak,Injuries,15
+2013,Perak,Deaths,10
+2013,Perlis,Injuries,3
+2013,Perlis,Deaths,2
+2013,Pulau Pinang,Injuries,8
+2013,Pulau Pinang,Deaths,1
+2013,Sabah,Injuries,15
+2013,Sabah,Deaths,14
+2013,Sarawak,Injuries,17
+2013,Sarawak,Deaths,14
+2013,Selangor,Injuries,22
+2013,Selangor,Deaths,8
+2013,Terengganu,Injuries,6
+2013,Terengganu,Deaths,1
+2013,W.P. Kuala Lumpur,Injuries,46
+2013,W.P. Kuala Lumpur,Deaths,4
+2013,W.P. Labuan,Injuries,0
+2013,W.P. Labuan,Deaths,2
+2013,W.P. Putrajaya,Injuries,0
+2013,W.P. Putrajaya,Deaths,0
+2014,Johor,Injuries,42
+2014,Johor,Deaths,11
+2014,Kedah,Injuries,19
+2014,Kedah,Deaths,8
+2014,Kelantan,Injuries,28
+2014,Kelantan,Deaths,3
+2014,Melaka,Injuries,12
+2014,Melaka,Deaths,2
+2014,Negeri Sembilan,Injuries,12
+2014,Negeri Sembilan,Deaths,5
+2014,Pahang,Injuries,20
+2014,Pahang,Deaths,7
+2014,Perak,Injuries,45
+2014,Perak,Deaths,16
+2014,Perlis,Injuries,12
+2014,Perlis,Deaths,0
+2014,Pulau Pinang,Injuries,36
+2014,Pulau Pinang,Deaths,7
+2014,Sabah,Injuries,22
+2014,Sabah,Deaths,28
+2014,Sarawak,Injuries,23
+2014,Sarawak,Deaths,15
+2014,Selangor,Injuries,64
+2014,Selangor,Deaths,27
+2014,Terengganu,Injuries,10
+2014,Terengganu,Deaths,3
+2014,W.P. Kuala Lumpur,Injuries,43
+2014,W.P. Kuala Lumpur,Deaths,6
+2014,W.P. Labuan,Injuries,1
+2014,W.P. Labuan,Deaths,1
+2014,W.P. Putrajaya,Injuries,0
+2014,W.P. Putrajaya,Deaths,0
+2015,Johor,Injuries,62
+2015,Johor,Deaths,18
+2015,Kedah,Injuries,48
+2015,Kedah,Deaths,10
+2015,Kelantan,Injuries,21
+2015,Kelantan,Deaths,9
+2015,Melaka,Injuries,14
+2015,Melaka,Deaths,7
+2015,Negeri Sembilan,Injuries,28
+2015,Negeri Sembilan,Deaths,7
+2015,Pahang,Injuries,33
+2015,Pahang,Deaths,2
+2015,Perak,Injuries,68
+2015,Perak,Deaths,14
+2015,Perlis,Injuries,7
+2015,Perlis,Deaths,0
+2015,Pulau Pinang,Injuries,18
+2015,Pulau Pinang,Deaths,3
+2015,Sabah,Injuries,30
+2015,Sabah,Deaths,33
+2015,Sarawak,Injuries,16
+2015,Sarawak,Deaths,13
+2015,Selangor,Injuries,60
+2015,Selangor,Deaths,23
+2015,Terengganu,Injuries,22
+2015,Terengganu,Deaths,6
+2015,W.P. Kuala Lumpur,Injuries,38
+2015,W.P. Kuala Lumpur,Deaths,8
+2015,W.P. Labuan,Injuries,2
+2015,W.P. Labuan,Deaths,0
+2015,W.P. Putrajaya,Injuries,0
+2015,W.P. Putrajaya,Deaths,0
+2016,Johor,Injuries,738
+2016,Johor,Deaths,228
+2016,Kedah,Injuries,454
+2016,Kedah,Deaths,105
+2016,Kelantan,Injuries,389
+2016,Kelantan,Deaths,105
+2016,Melaka,Injuries,469
+2016,Melaka,Deaths,64
+2016,Negeri Sembilan,Injuries,443
+2016,Negeri Sembilan,Deaths,90
+2016,Pahang,Injuries,535
+2016,Pahang,Deaths,140
+2016,Perak,Injuries,626
+2016,Perak,Deaths,141
+2016,Perlis,Injuries,85
+2016,Perlis,Deaths,6
+2016,Pulau Pinang,Injuries,382
+2016,Pulau Pinang,Deaths,93
+2016,Sabah,Injuries,396
+2016,Sabah,Deaths,117
+2016,Sarawak,Injuries,399
+2016,Sarawak,Deaths,161
+2016,Selangor,Injuries,989
+2016,Selangor,Deaths,269
+2016,Terengganu,Injuries,371
+2016,Terengganu,Deaths,85
+2016,W.P. Kuala Lumpur,Injuries,187
+2016,W.P. Kuala Lumpur,Deaths,65
+2016,W.P. Labuan,Injuries,18
+2016,W.P. Labuan,Deaths,4
+2016,W.P. Putrajaya,Injuries,37
+2016,W.P. Putrajaya,Deaths,4
+2017,Johor,Injuries,53
+2017,Johor,Deaths,19
+2017,Kedah,Injuries,35
+2017,Kedah,Deaths,10
+2017,Kelantan,Injuries,18
+2017,Kelantan,Deaths,2
+2017,Melaka,Injuries,39
+2017,Melaka,Deaths,4
+2017,Negeri Sembilan,Injuries,21
+2017,Negeri Sembilan,Deaths,11
+2017,Pahang,Injuries,24
+2017,Pahang,Deaths,5
+2017,Perak,Injuries,48
+2017,Perak,Deaths,11
+2017,Perlis,Injuries,1
+2017,Perlis,Deaths,0
+2017,Pulau Pinang,Injuries,29
+2017,Pulau Pinang,Deaths,7
+2017,Sabah,Injuries,27
+2017,Sabah,Deaths,18
+2017,Sarawak,Injuries,32
+2017,Sarawak,Deaths,15
+2017,Selangor,Injuries,72
+2017,Selangor,Deaths,31
+2017,Terengganu,Injuries,22
+2017,Terengganu,Deaths,3
+2017,W.P. Kuala Lumpur,Injuries,19
+2017,W.P. Kuala Lumpur,Deaths,29
+2017,W.P. Labuan,Injuries,4
+2017,W.P. Labuan,Deaths,0
+2017,W.P. Putrajaya,Injuries,2
+2017,W.P. Putrajaya,Deaths,0
+2018,Johor,Injuries,54
+2018,Johor,Deaths,11
+2018,Kedah,Injuries,24
+2018,Kedah,Deaths,7
+2018,Kelantan,Injuries,13
+2018,Kelantan,Deaths,1
+2018,Melaka,Injuries,34
+2018,Melaka,Deaths,3
+2018,Negeri Sembilan,Injuries,24
+2018,Negeri Sembilan,Deaths,3
+2018,Pahang,Injuries,21
+2018,Pahang,Deaths,5
+2018,Perak,Injuries,22
+2018,Perak,Deaths,16
+2018,Perlis,Injuries,5
+2018,Perlis,Deaths,1
+2018,Pulau Pinang,Injuries,31
+2018,Pulau Pinang,Deaths,3
+2018,Sabah,Injuries,24
+2018,Sabah,Deaths,14
+2018,Sarawak,Injuries,37
+2018,Sarawak,Deaths,10
+2018,Selangor,Injuries,68
+2018,Selangor,Deaths,14
+2018,Terengganu,Injuries,11
+2018,Terengganu,Deaths,1
+2018,W.P. Kuala Lumpur,Injuries,29
+2018,W.P. Kuala Lumpur,Deaths,7
+2018,W.P. Labuan,Injuries,0
+2018,W.P. Labuan,Deaths,1
+2018,W.P. Putrajaya,Injuries,0
+2018,W.P. Putrajaya,Deaths,0
+2019,Johor,Injuries,91
+2019,Johor,Deaths,14
+2019,Kedah,Injuries,35
+2019,Kedah,Deaths,7
+2019,Kelantan,Injuries,18
+2019,Kelantan,Deaths,2
+2019,Melaka,Injuries,14
+2019,Melaka,Deaths,2
+2019,Negeri Sembilan,Injuries,16
+2019,Negeri Sembilan,Deaths,8
+2019,Pahang,Injuries,28
+2019,Pahang,Deaths,12
+2019,Perak,Injuries,43
+2019,Perak,Deaths,18
+2019,Perlis,Injuries,3
+2019,Perlis,Deaths,0
+2019,Pulau Pinang,Injuries,29
+2019,Pulau Pinang,Deaths,2
+2019,Sabah,Injuries,29
+2019,Sabah,Deaths,14
+2019,Sarawak,Injuries,34
+2019,Sarawak,Deaths,10
+2019,Selangor,Injuries,70
+2019,Selangor,Deaths,29
+2019,Terengganu,Injuries,16
+2019,Terengganu,Deaths,0
+2019,W.P. Kuala Lumpur,Injuries,27
+2019,W.P. Kuala Lumpur,Deaths,3
+2019,W.P. Labuan,Injuries,2
+2019,W.P. Labuan,Deaths,0
+2019,W.P. Putrajaya,Injuries,0
+2019,W.P. Putrajaya,Deaths,0
+2020,Johor,Injuries,45
+2020,Kedah,Injuries,16
+2020,Kelantan,Injuries,21
+2020,Melaka,Injuries,19
+2020,Negeri Sembilan,Injuries,16
+2020,Pahang,Injuries,33
+2020,Perak,Injuries,49
+2020,Perlis,Injuries,1
+2020,Pulau Pinang,Injuries,44
+2020,Sabah,Injuries,44
+2020,Sarawak,Injuries,16
+2020,Selangor,Injuries,66
+2020,Terengganu,Injuries,9
+2020,W.P. Kuala Lumpur,Injuries,32
+2020,W.P. Labuan,Injuries,2
+2020,W.P. Putrajaya,Injuries,-
+2020,Johor,Deaths,16
+2020,Kedah,Deaths,1
+2020,Kelantan,Deaths,2
+2020,Melaka,Deaths,6
+2020,Negeri Sembilan,Deaths,4
+2020,Pahang,Deaths,5
+2020,Perak,Deaths,16
+2020,Perlis,Deaths,3
+2020,Pulau Pinang,Deaths,14
+2020,Sabah,Deaths,17
+2020,Sarawak,Deaths,13
+2020,Selangor,Deaths,18
+2020,Terengganu,Deaths,3
+2020,W.P. Kuala Lumpur,Deaths,1
+2020,W.P. Labuan,Deaths,-
+2020,W.P. Putrajaya,Deaths,-
+2021,Johor,Injuries,49 
+2021,Kedah,Injuries,29 
+2021,Kelantan,Injuries,14 
+2021,Melaka,Injuries,8 
+2021,Negeri Sembilan,Injuries,22 
+2021,Pahang,Injuries,14 
+2021,Perak,Injuries,42 
+2021,Perlis,Injuries,-
+2021,Pulau Pinang,Injuries,27 
+2021,Sabah,Injuries,29 
+2021,Sarawak,Injuries,23 
+2021,Selangor,Injuries,58 
+2021,Terengganu,Injuries,12 
+2021,W.P. Kuala Lumpur,Injuries,28 
+2021,W.P. Labuan,Injuries,5 
+2021,W.P. Putrajaya,Injuries,1 
+2021,Johor,Deaths,12 
+2021,Kedah,Deaths,8 
+2021,Kelantan,Deaths,4 
+2021,Melaka,Deaths,2 
+2021,Negeri Sembilan,Deaths,5 
+2021,Pahang,Deaths,2 
+2021,Perak,Deaths,9 
+2021,Perlis,Deaths,1 
+2021,Pulau Pinang,Deaths,3 
+2021,Sabah,Deaths,9 
+2021,Sarawak,Deaths,2 
+2021,Selangor,Deaths,14 
+2021,Terengganu,Deaths,2 
+2021,W.P. Kuala Lumpur,Deaths,5 
+2021,W.P. Labuan,Deaths,1 
+2021,W.P. Putrajaya,Deaths,-

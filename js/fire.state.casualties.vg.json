@@ -1,0 +1,30 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Fire Casualties by State and Year",
+  "data": {
+    "url": "https://raw.githubusercontent.com/MariamRaihan/fit3179-DV2/refs/heads/main/data/m-20210325041031_202307061229540_2000-2021-number-of-casualties-in-fire-breakouts-by-state-malay.csv"
+  },
+  "mark": "rect",
+  "encoding": {
+    "x": {"field": "Year", "type": "ordinal", "title": "Year"},
+    "y": {"field": "State", "type": "nominal", "title": "State"},
+    "color": {
+      "aggregate": "sum",
+      "field": "Value",
+      "type": "quantitative",
+      "title": "Casualties",
+      "scale": {
+        "scheme": "redblue" 
+      }
+    },
+    "tooltip": [
+      {"field": "Year"},
+      {"field": "State"},
+      {"aggregate": "sum", "field": "Value", "title": "Total Casualties"}
+    ]
+  },
+  "config": {
+    "view": {"stroke": "transparent"}
+  }
+}
+

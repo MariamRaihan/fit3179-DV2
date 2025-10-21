@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fire Casualties in Malaysia</title>
+
+  <!-- Vega, Vega-Lite, Vega-Embed -->
+  <script src="https://cdn.jsdelivr.net/npm/vega@5.20.2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.1.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.17.0"></script>
+
+  <!-- Link to your CSS -->
+  <link rel="stylesheet" type="text/css" href="css/styles.css" media="all">
+</head>
+
+<body>
+  <div class="chart-container">
+
+    <!-- Header -->
+    <div class="chart-header">
+      <h1 class="chart-title">
+        <span style="color:#FF6B35;">Population</span> and 
+        <span style="color:#D62828;">Fire Casualties</span> in Malaysia (2000 - 2021)
+      </h1>
+      <p class="subtitle">
+        A comparative overview of Malaysia's population and fire casualty patterns from 2000 to 2021.
+      </p>
+    </div>
+
+    <!-- Choropleth Map Summary -->
+    <div class="map-summary">
+      <p>
+        In 2021, <strong>Selangor</strong> records the highest fire casualties, 
+        followed by <strong>Sabah</strong> and <strong>Johor</strong>. 
+        <strong>Perlis</strong> and <strong>Putrajaya</strong> remain the lowest throughout the years.
+      </p>
+      <p>
+        Overall, western coastal states show <strong>higher incidents</strong>, 
+        suggesting population density as a key factor.
+      </p>
+    </div>
+
+    <!-- Choropleth Map Visualisation -->
+    <div class="chart-row">
+      <div id="symbol_map"></div>
+    </div>
+
+    <!-- Line Chart Summary -->
+    <div class="map-summary">
+      <p>
+        <strong>Fire deaths</strong> remain relatively low compared to the overall 
+        <strong>population growth</strong> from 2000 to 2021. 
+        A sharp spike occurs in <strong>2016</strong>, followed by a decline.
+      </p>
+      <p>
+        Overall, Malaysia's <strong>population increases steadily</strong>, 
+        while <strong>fire-related fatalities fluctuate</strong> with isolated peaks.
+      </p>
+    </div>
+
+    <!-- Line Chart -->
+    <div class="chart-row">
+      <div id="line_chart"></div>
+    </div>
+
+    <!-- Bar Chart + Summary -->
+    <div class="chart-row side-by-side">
+      <div id="bar_chart"></div>
+      <div class="map-summary">
+        <p>
+          <strong>Selangor</strong> records the most fire casualties in Malaysia,
+          followed by <strong>Johor</strong> and <strong>Perak</strong>. 
+          <strong>Putrajaya</strong> and <strong>Labuan</strong> remain the lowest.
+        </p>
+        <p>
+          Overall, <strong>urbanised states</strong> experience higher casualty totals,
+          likely due to higher population density and industrial activity.
+        </p>
+      </div>
+    </div>
+
+    <!-- Area Chart + Summary -->
+    <div class="chart-row side-by-side">
+      <div id="area_chart"></div>
+      <div class="map-summary">
+        <p>
+          <strong>Injuries</strong> consistently exceed <strong>deaths</strong> 
+          across the 2000 - 2021 period, with a major spike in <strong>2016</strong>.
+        </p>
+        <p>
+          After 2016, both metrics decline sharply and stabilise, 
+          indicating improved <strong>fire safety response</strong> and prevention measures.
+        </p>
+      </div>
+    </div>
+
+    <!-- Heat Map + Summary -->
+    <div class="chart-row side-by-side">
+      <div id="heat_map"></div>
+      <div class="map-summary">
+        <p>
+          The heatmap shows that <strong>Selangor</strong>, <strong>Sabah</strong>, and <strong>Johor</strong> 
+          experience higher casualties, particularly in <strong>2016</strong>.
+        </p>
+        <p>
+          Casualty numbers remain relatively <strong>low and stable</strong> across other years and states, 
+          suggesting that <strong>isolated incidents</strong> drive major spikes rather than consistent trends.
+        </p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="chart-footer">
+      <p>Data visualisation is created by Mariam Shazmin Mohamed Raihan.</p>
+      <p>
+        Data sources:<br>
+        <strong>1) Data Gov Malaysia</strong> - archive.data.gov.my/data/ms_MY/dataset/number-of-casualties-in-fire-breakouts-by-state-malaysia/resource/8919273f-5795-44ec-8728-9c3595bb97fb <br>
+        <strong>2) DOSM</strong> - open.dosm.gov.my/data-catalogue/population_state
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Vega Embed Scripts -->
+  <script type="text/javascript">
+    vegaEmbed('#symbol_map', "js/fire.map.vg.json", { actions: false }).catch(console.error);
+    vegaEmbed('#bar_chart', "js/fire.casualties.vg.json", { actions: false }).catch(console.error);
+    vegaEmbed('#line_chart', "js/fire.population.vg.json", { actions: false }).catch(console.error);
+    vegaEmbed('#area_chart', "js/fire.death.injuries.vg.json", { actions: false }).catch(console.error);
+    vegaEmbed('#heat_map', "js/fire.state.casualties.vg.json", { actions: false }).catch(console.error);
+  </script>
+
+</body>
+</html>
